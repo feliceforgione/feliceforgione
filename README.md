@@ -1,340 +1,90 @@
-![logo](https://github.com/feliceforgione/feliceforgione/blob/main/img/githubbanner.jpg)
-<h3 align="center">A passionate full-stack web developer from New York</h3>
+![banner](https://github.com/feliceforgione/feliceforgione/blob/main/img/githubbanner.jpg)
 
-👨‍💻 Many of my projects are available at [feliceforgione.com](feliceforgione.com)
-
-⚡ Fun fact **A piece of brain tissue the size of a grain of sand contains
-100,000 neurons and 1 billion synapses**
-<br />
-
-<div align="none" style="clear: both"></div>
-
-## Skills
 <div align="center">
-  <H3> Frontend</H3>
-  <img
-      src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/javascript-colored.svg"
-      width="36"
-      height="36"
-      alt="JavaScript"
-      title="JavaScript"
-  />&nbsp;
-  <img
-      src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/typescript-colored.svg"
-      width="36"
-      height="36"
-      alt="TypeScript"
-      title="TypeScript"
-  />&nbsp;
-  <img
-      src="https://feliceforgione.com/icons/nextjs.svg"
-      width="36"
-      height="36"
-      alt="Nextjs"
-      title="Nextjs"
-  />&nbsp;
-  <img
-      src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/react-colored.svg"
-      width="36"
-      height="36"
-      alt="React"
-      title="React"
-  />&nbsp;
-<img
-      src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/webpack-colored.svg"
-      width="36"
-      height="36"
-      alt="Webpack"
-      title="Webpack"
-  />&nbsp;
-  <img
-      src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/tailwindcss-colored.svg"
-      width="36"
-      height="36"
-      alt="TailwindCSS"
-      title="TailwindCSS"
-  />&nbsp;
-<img
-      src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/bootstrap-colored.svg"
-      width="36"
-      height="36"
-      alt="Bootstrap"
-      title="Bootstrap"
-  />&nbsp;
-  <img
-      src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/html5-colored.svg"
-      width="36"
-      height="36"
-      alt="HTML5"
-      title="HTML5"
-  />&nbsp;
-  <img
-      src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/css3-colored.svg"
-      width="36"
-      height="36"
-      alt="CSS3"
-      title="CSS3"
-  />&nbsp;
+
+<a href="https://feliceforgione.com">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=7AA2F7&center=true&vCenter=true&width=640&lines=Full-Stack+Software+Engineer;Building+AI-integrated%2C+cloud-native+apps;LLM+pipelines+%C2%B7+Agentic+workflows+%C2%B7+RAG" alt="Typing intro" />
+</a>
+
+<p>
+  <a href="https://feliceforgione.com"><img src="https://img.shields.io/badge/Portfolio-feliceforgione.com-7AA2F7?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/feliceforgione"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://x.com/forgione67"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
+</p>
+
 </div>
 
-<div align="center">  
-  <H3> Backend</H3>
-  <img
-      src="https://feliceforgione.com/icons/python.svg"
-      width="36"
-      height="36"
-      alt="Python"
-      title="Python"
-  />&nbsp;
-<img
-      src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/nodejs-colored.svg"
-      width="36"
-      height="36"
-      alt="NodeJS"
-      title="NodeJS"
-  />&nbsp;
-  <img
-      src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/express-colored.svg"
-      width="36"
-      height="36"
-      alt="Express"
-      title="Express""
-  />&nbsp;
- <img
-      src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/graphql-colored.svg"
-      width="36"
-      height="36"
-      alt="GraphQL"
-      title="GraphQL"
-  />&nbsp;
-  <img
-      src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/fastapi-colored.svg"
-      width="36"
-      height="36"
-      alt="Fast API"
-      title="Fast API"
-  />&nbsp;
-    <img
-      src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/php-colored.svg"
-      width="36"
-      height="36"
-      alt="PHP"
-      title="PHP"
-  />&nbsp;
-   <img
-      src="https://feliceforgione.com/icons/stripe.svg"
-      width="36"
-      height="36"
-      alt="Stripe"
-      title="Stripe"
-  />&nbsp;
-</div>
-<div align="center">
-  <H3> Databases</H3>
-  <img
-      src="https://feliceforgione.com/icons/postgresql.svg"
-      width="36"
-      height="36"
-      alt="PostgreSQL"
-      title="PostgreSQL"
-  />&nbsp;
-    <img
-      src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/mongodb-colored.svg"
-      width="36"
-      height="36"
-      alt="MongoDB"
-      title="MongoDB"
-  />&nbsp;
-  <img
-      src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/mysql-colored.svg"
-      width="36"
-      height="36"
-      alt="MySQL"
-      title="MySQL"
-  />&nbsp;
-    <img
-      src="https://feliceforgione.com/icons/supabase.svg"
-      width="36"
-      height="36"
-      alt="Supabase"
-      title="Supabase"
-  />&nbsp;
-<img
-      src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/oracle-colored.svg"
-      width="36"
-      height="36"
-      alt="Oracle"
-  />&nbsp;
-</div>
-<div align="center">
-  <h3>AI</h3>
-  <div
-    style="display: flex; flex-wrap: wrap; gap: 10px; justify-content: center"
-  >
-    <img
-      alt="OpenAI"
-      title="OpenAI"
-      width="36"
-      height="36"
-      src="https://feliceforgione.com/icons/openai.svg"
-    />&nbsp;
-    <img
-      alt="LangChain"
-      title="LangChain"
-      width="36"
-      height="36"
-      src="https://feliceforgione.com/icons/langchain.svg"
-    />&nbsp;
-    <img
-      alt="Vercel AI"
-      title="Vercel AI"
-      width="36"
-      height="36"
-      src="https://feliceforgione.com/icons/vercel.svg"
-    />&nbsp;
-    <img
-      alt="Gemini"
-      title="Gemini"
-      width="36"
-      height="36"
-      src="https://feliceforgione.com/icons/gemini.svg"
-    />&nbsp;
-    <img
-      alt="n8n"
-      title="n8n"
-      width="36"
-      height="36"
-      src="https://feliceforgione.com/icons/n8n.svg"
-    />&nbsp;
-    <img
-      alt="Ollama"
-      title="Ollama"
-      width="36"
-      height="36"
-      src="https://feliceforgione.com/icons/ollama.svg"
-    />
-  </div>
-</div>
-<div align="center">
-  <h3>DevOps</h3>
-    <img
-      alt="AWS"
-      title="AWS"
-      width="36"
-      height="36"
-      src="https://feliceforgione.com/icons/aws.svg"
-    />   &nbsp; 
-    <img
-      alt="GCP"
-      title="GCP"
-      width="36"
-      height="36"
-      src="https://feliceforgione.com/icons/gcp.svg"
-    />&nbsp;
-    <img
-      alt="Azure"
-      title="Azure"
-      width="36"
-      height="36"
-      src="https://feliceforgione.com/icons/azure.png"
-    />&nbsp;
-     <img
-      alt="Docker"
-      title="Docker"
-      width="36"
-      height="36"
-      src="https://feliceforgione.com/icons/docker.svg"
-    />&nbsp;
-    <img
-      alt="Jest"
-      title="Jest"
-      width="36"
-      height="36"
-      src="https://feliceforgione.com/icons/jest.svg"
-    />&nbsp;
-</div>
-<div align="none" style="clear: both">&nbsp;</div>
-<div  align="center">
-  <img
-    width="215"
-    height="80"
-    src="https://feliceforgione.com/_next/image?url=%2Fmicrosoft-certified-ai-engineer-badge.png&w=640&q=75"
-  />&nbsp;&nbsp;<img
-    width="225"
-    height="80"
-    src="https://feliceforgione.com/_next/image?url=%2Foracle-dba-badge.png&w=640&q=75"
-  />
-</div>
+## About Me
 
-## Socials
+Full-Stack Software Engineer with **3+ years** of experience building **AI-integrated, cloud-native applications**. I work primarily in **TypeScript, Python, React, and Next.js**, with production experience designing **LLM pipelines**, **agentic workflows**, and **semantic retrieval systems**.
 
-<div align="left">
-  <a
-    href="https://www.github.com/feliceforgione"
-    target="_blank"
-    rel="noreferrer"
-    ><img
-      src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg"
-      width="32"
-      height="32"
-  /></a>&nbsp;
-  <a
-    href="https://www.linkedin.com/in/feliceforgione"
-    target="_blank"
-    rel="noreferrer"
-    ><img
-      src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg"
-      width="32"
-      height="32"
-  /></a>&nbsp;
-  <a href="https://www.twitter.com/forgione67" target="_blank" rel="noreferrer"
-    ><img
-      src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/twitter.svg"
-      width="32"
-      height="32"
-  /></a>
-</div>
+- Shipping GenAI features with observability, evaluation frameworks, and secure CI/CD
+- Building with Claude & OpenAI APIs, LangChain, RAG, and the Model Context Protocol (MCP)
+- Microsoft Certified: Azure AI Engineer Associate
+- Based in New York
 
+## Tech Stack
 
-## Featured Work
-<div>
-<a href="https://github.com/feliceforgione/foodiegram"><img
-    src="https://user-images.githubusercontent.com/93881327/210208867-2cb251ad-941b-41c4-a0f5-e276efde21da.png"
-    width="49%"
-    height="500px"
-/></a>
-<a href="https://github.com/feliceforgione/iEats2"><img
-    src="https://raw.githubusercontent.com/feliceforgione/iEats2/main/public/ieatsScreenshot.jpg"
-    width="49%"
-    height="500px"
-/></a></div>
-<hr width="98%" />
-<div>
-<a href="https://github.com/feliceforgione/medicineCabinet"
-  ><img
-    src="https://raw.githubusercontent.com/feliceforgione/medicineCabinet/main/public/medicineCabinetScreenshot.png"
-    width="49%"
-    height="500px"
-/></a>
-<a href="https://github.com/feliceforgione/otc_api"
-  ><img
-    src="https://raw.githubusercontent.com/feliceforgione/otc_api/main/public/otc_api_homeScreenshot.png"
-    width="49%"
-    height="500px"
-/></a>
-</div>
+**Frontend**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=js,ts,nextjs,react,tailwind&theme=dark" alt="Frontend" />
+  <br />
+  <img src="https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React Native" />
+  <img src="https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo&logoColor=white" alt="Expo" />
+</p>
+
+**Backend & APIs**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,python,express,fastapi,graphql&theme=dark" alt="Backend" />
+  <br />
+  <img src="https://img.shields.io/badge/REST_APIs-1E293B?style=flat-square&logo=openapiinitiative&logoColor=white" alt="REST APIs" />
+</p>
+
+**AI**
+
+<p>
+  <img src="https://img.shields.io/badge/Claude_API-D97757?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude API" />
+  <img src="https://img.shields.io/badge/OpenAI_API-412991?style=for-the-badge&logo=openai&logoColor=white" alt="OpenAI API" />
+  <img src="https://img.shields.io/badge/Vercel_AI_SDK-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel AI SDK" />
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain" />
+  <img src="https://img.shields.io/badge/RAG-0F766E?style=for-the-badge" alt="RAG" />
+  <img src="https://img.shields.io/badge/MCP-111827?style=for-the-badge&logo=modelcontextprotocol&logoColor=white" alt="Model Context Protocol" />
+  <img src="https://img.shields.io/badge/Langfuse-0A0A0A?style=for-the-badge" alt="Langfuse" />
+</p>
+
+**DevOps & Cloud**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=azure,docker,githubactions,grafana&theme=dark" alt="DevOps" />
+</p>
+
+**Databases**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=postgres,mongodb,mysql&theme=dark" alt="Databases" />
+  <br />
+  <img src="https://img.shields.io/badge/Oracle-F80000?style=flat-square&logoColor=white" alt="Oracle" />
+  <img src="https://img.shields.io/badge/SQL-336791?style=flat-square" alt="SQL" />
+</p>
+
+## Certifications
+
+<p align="center">
+  <a href="https://learn.microsoft.com/en-us/credentials/certifications/azure-ai-engineer/"><img height="80" src="./azure-ai-engineer-badge.svg" alt="Microsoft Certified: Azure AI Engineer Associate" /></a>
+  &nbsp;&nbsp;
+  <a href="https://learn.microsoft.com/en-us/credentials/certifications/azure-administrator/"><img height="80" src="./azure-administrator-badge.svg" alt="Microsoft Certified: Azure Administrator Associate" /></a>
+  &nbsp;&nbsp;
+  <img height="80" src="./oracle-dba-badge.svg" alt="Oracle Certified Database Administrator" />
+</p>
 
 ## GitHub Stats
 
-<div style="display: flex; justify-content: space-between">
-  <img
-    align="center"
-    src="https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api?username=feliceforgione&&show_icons=true&theme=tokyonight"
-    width="49%"
-  />
-  <img
-    align="center"
-    src="https://github-readme-streak-stats.herokuapp.com/?user=feliceforgione&theme=tokyonight"
-    width="49%"
-  />
-</div>
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=feliceforgione&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats" />
+  <img height="170" src="https://streak-stats.demolab.com?user=feliceforgione&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+</p>
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=feliceforgione&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+</p>
