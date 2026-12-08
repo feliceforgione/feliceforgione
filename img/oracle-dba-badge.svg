@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="120" viewBox="0 0 400 120" role="img" aria-label="Oracle Certified Database Administrator">
+  <title>Oracle Certified Database Administrator</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#140b0a"/>
+      <stop offset="1" stop-color="#4a1512"/>
+    </linearGradient>
+  </defs>
+  <rect x="0.5" y="0.5" width="399" height="119" rx="14" fill="url(#bg)" stroke="#c74634" stroke-opacity="0.6"/>
+  <svg x="17" y="15" width="90" height="90" viewBox="0 0 16 16">
+    <path fill="#EA1B22" fill-rule="evenodd" d="M.1 8c0 2.761 2.237 5 4.997 5h5.806A4.999 4.999 0 0015.9 8c0-2.761-2.237-5-4.997-5H5.097A4.999 4.999 0 00.1 8zm13.911 0a3.235 3.235 0 01-3.234 3.237h-5.55A3.235 3.235 0 011.991 8a3.235 3.235 0 013.234-3.236h5.551A3.235 3.235 0 0114.011 8z" clip-rule="evenodd"/>
+  </svg>
+  <g font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif">
+    <text x="128" y="52" font-size="14" font-weight="600" fill="#ff8a7a" letter-spacing="1.2">ORACLE CERTIFIED</text>
+    <text x="128" y="82" font-size="22" font-weight="700" fill="#ffffff">Database Administrator</text>
+  </g>
+</svg>
