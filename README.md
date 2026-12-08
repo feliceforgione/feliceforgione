@@ -29,17 +29,13 @@ Full-Stack Software Engineer with **3+ years** of experience building **AI-integ
 
 <p>
   <img src="https://skillicons.dev/icons?i=js,ts,nextjs,react,tailwind&theme=dark" alt="Frontend" />
-  <br />
-  <img src="https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React Native" />
-  <img src="https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo&logoColor=white" alt="Expo" />
 </p>
 
 **Backend & APIs**
 
 <p>
   <img src="https://skillicons.dev/icons?i=nodejs,python,express,fastapi,graphql&theme=dark" alt="Backend" />
-  <br />
-  <img src="https://img.shields.io/badge/REST_APIs-1E293B?style=flat-square&logo=openapiinitiative&logoColor=white" alt="REST APIs" />
+  <img height="48" src="https://raw.githubusercontent.com/cncf/artwork/main/projects/grpc/icon/color/grpc-icon-color.svg" alt="gRPC" title="gRPC" />
 </p>
 
 **AI**
@@ -63,28 +59,26 @@ Full-Stack Software Engineer with **3+ years** of experience building **AI-integ
 **Databases**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=postgres,mongodb,mysql&theme=dark" alt="Databases" />
-  <br />
-  <img src="https://img.shields.io/badge/Oracle-F80000?style=flat-square&logoColor=white" alt="Oracle" />
-  <img src="https://img.shields.io/badge/SQL-336791?style=flat-square" alt="SQL" />
+  <img height="48" src="https://skillicons.dev/icons?i=postgres&theme=dark" alt="PostgreSQL" title="PostgreSQL" />
+  <img height="48" src="https://skillicons.dev/icons?i=mongodb&theme=dark" alt="MongoDB" title="MongoDB" />
+  <img height="48" src="https://skillicons.dev/icons?i=mysql&theme=dark" alt="MySQL" title="MySQL" />
+  <img height="48" src="./img/sql-icon.svg" alt="SQL" title="SQL" />
+  <img height="48" src="./img/oracle-svgrepo-com.svg" alt="Oracle" title="Oracle" />
 </p>
 
 ## Certifications
 
 <p align="center">
-  <a href="https://learn.microsoft.com/en-us/credentials/certifications/azure-ai-engineer/"><img height="80" src="./azure-ai-engineer-badge.svg" alt="Microsoft Certified: Azure AI Engineer Associate" /></a>
+  <a href="https://learn.microsoft.com/en-us/credentials/certifications/azure-ai-engineer/"><img height="80" src="./img/azure-ai-engineer-badge.svg" alt="Microsoft Certified: Azure AI Engineer Associate" /></a>
   &nbsp;&nbsp;
-  <a href="https://learn.microsoft.com/en-us/credentials/certifications/azure-administrator/"><img height="80" src="./azure-administrator-badge.svg" alt="Microsoft Certified: Azure Administrator Associate" /></a>
+  <a href="https://learn.microsoft.com/en-us/credentials/certifications/azure-administrator/"><img height="80" src="./img/azure-administrator-badge.svg" alt="Microsoft Certified: Azure Administrator Associate" /></a>
   &nbsp;&nbsp;
-  <img height="80" src="./oracle-dba-badge.svg" alt="Oracle Certified Database Administrator" />
+  <img height="80" src="./img/oracle-dba-badge.svg" alt="Oracle Certified Database Administrator" />
 </p>
 
 ## GitHub Stats
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=feliceforgione&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats" />
+  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=feliceforgione&theme=tokyonight" alt="GitHub stats" />
   <img height="170" src="https://streak-stats.demolab.com?user=feliceforgione&theme=tokyonight&hide_border=true" alt="GitHub streak" />
-</p>
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=feliceforgione&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
 </p>
